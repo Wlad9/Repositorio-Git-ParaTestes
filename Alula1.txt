@@ -15,3 +15,5 @@ offline, os detalhes são incluídos no arquivo de log fornecido pelo sinalizado
 
 
 C:\WINDOWS\system32>
+++++++++++++++++++++++++++++++++++++++++
+Instrução de dados normalizados.
