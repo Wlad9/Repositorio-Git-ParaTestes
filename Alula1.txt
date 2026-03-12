@@ -1,0 +1,17 @@
+------------------------------------------------
+
+C:\WINDOWS\system32>sfc /scannow
+
+Iniciando verificação de arquivos. O processo levará alguns minutos para ser concluído.
+
+Iniciando fase de verificação de verificação do sistema.
+Verificação 100% concluída.
+
+A Proteção de Recursos do Windows encontrou arquivos corrompidos e os reparou com êxito.
+Para reparos online, os detalhes são incluídos no arquivo de log CBS localizado em
+windir\Logs\CBS\CBS.log. Por exemplo, C:\Windows\Logs\CBS\CBS.log. Para reparos
+offline, os detalhes são incluídos no arquivo de log fornecido pelo sinalizador /OFFLOGFILE.
+
+
+
+C:\WINDOWS\system32>
